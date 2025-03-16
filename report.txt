@@ -1,0 +1,96 @@
+Starting diagnostics at 2025-03-16 14:48:45
+
+===== System Information =====
+Operating System: Windows
+Windows Release: 10
+Windows Version: 10.0.19045
+Architecture: ('64bit', 'WindowsPE')
+Machine: AMD64
+Processor: Intel64 Family 6 Model 142 Stepping 10, GenuineIntel
+Total RAM: 7.92 GB
+Available RAM: 2.28 GB
+Free Disk Space: 23.06 GB
+
+===== File System Information =====
+Current Directory: C:\Users\Deepak Reji\projects\llm_engineering\week1
+Write permission: OK
+
+Files in Current Directory:
+ - .ipynb_checkpoints
+ - Guide to Jupyter.ipynb
+ - Intermediate Python.ipynb
+ - Untitled.ipynb
+ - __pycache__
+ - community-contributions
+ - day1.ipynb
+ - day2 EXERCISE.ipynb
+ - day5.ipynb
+ - diagnostics.py
+ - report.txt
+ - solutions
+ - troubleshooting.ipynb
+ - week1 EXERCISE.ipynb
+
+===== Git Repository Information =====
+Git Repository Root: C:/Users/Deepak Reji/projects/llm_engineering
+Current Commit: 4e7db3a08a16a9da505b5912a51afe8803bb60c0
+Remote Origin: https://github.com/ed-donner/llm_engineering.git
+
+===== Environment File Check =====
+.env file exists at: C:/Users/Deepak Reji/projects/llm_engineering\.env
+OPENAI_API_KEY found in .env file
+
+===== Anaconda Environment Check =====
+Anaconda environment is active:
+Environment Path: E:\Anaconda\envs\llms
+Environment Name: llms
+Conda Version: conda 24.11.3
+
+Python Environment:
+Python Version: 3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:29:43) [MSC v.1943 64 bit (AMD64)]
+Python Executable: E:\Anaconda\envs\llms\python.exe
+
+Required Package Versions:
+openai: 1.66.3
+python-dotenv: 1.0.1
+requests: 2.32.3
+gradio: 5.21.0
+transformers: 4.49.0
+
+===== Virtualenv Check =====
+No active virtualenv detected
+
+===== Network Connectivity Check =====
+SSL Version: OpenSSL 3.4.1 11 Feb 2025
+✓ Connected to https://www.google.com
+  Response time: 0.11s
+
+Performing bandwidth test using speedtest-cli...
+Download speed: 51.23 Mbps
+Upload speed: 31.51 Mbps
+
+===== Environment Variables Check =====
+
+PYTHONPATH is not set.
+
+Python sys.path:
+ - E:\Anaconda\envs\llms\python311.zip
+ - E:\Anaconda\envs\llms\DLLs
+ - E:\Anaconda\envs\llms\Lib
+ - E:\Anaconda\envs\llms
+ - 
+ - E:\Anaconda\envs\llms\Lib\site-packages
+ - E:\Anaconda\envs\llms\Lib\site-packages\win32
+ - E:\Anaconda\envs\llms\Lib\site-packages\win32\lib
+ - E:\Anaconda\envs\llms\Lib\site-packages\Pythonwin
+ - E:\Anaconda\envs\llms\Lib\site-packages\setuptools\_vendor
+OPENAI_API_KEY is set after calling load_dotenv()
+
+===== Additional Diagnostics =====
+Temp directory is writable: C:\Users\DEEPAK~1\AppData\Local\Temp
+
+✅ All diagnostics passed successfully!
+
+
+Completed diagnostics at 2025-03-16 14:49:41
+
